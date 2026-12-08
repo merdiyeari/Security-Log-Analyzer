@@ -9,4 +9,4 @@ A lightweight Python-based security log parser designed for **SOC analysts** and
 
 ## Usage
 ```bash
-python log_analyzer.py
+python log_analyzer.py 
